@@ -1,0 +1,11 @@
+model:
+  provider: anthropic
+  default: claude-opus-4-8
+  base_url: https://api.lmuai.com
+platforms:
+  api_server:
+    port: 8642
+    enabled: true
+mcp_servers: {}
+agent:
+  service_tier: normal
